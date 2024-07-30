@@ -6,11 +6,12 @@ Welcome to the AgoraChat-UIKit-web wiki!
 easemob-chat-uikit 是基于环信 IM SDK 的一款 UI 组件库，包含三个级别的组件：通用的纯 UI 组件，和包含聊天业务逻辑的 module 组件，以及可以完整使用的容器组件, 组件内部集成了 IM SDK，用户可以使用 UIKit 快速搭建应用，同时 UIKit 也提供扩展和定制化能力，开发者可根据实际业务需求利用该库自定义 IM 应用。
 
 在 wiki 中主要介绍了怎样使用容器级别组件快速搭建应用，和如何自定义容器组件，以及常见的一些定制话需求怎样实现和常见问题。
+
 组件库全部组件文档可以查看[storybook](https://storybook.easemob.com/)
 
 ## demo 体验
 
-- 使用 UIKit 快速搭建的 [demo](https://webim-h5.easemob.com/)
+- 使用 UIKit 快速搭建的 [demo](https://livestream-hsb.oss-cn-beijing.aliyuncs.com/login)
 - demo 项目源码: https://github.com/easemob/easemob-demo-react/tree/dev_4.0 
 
 
